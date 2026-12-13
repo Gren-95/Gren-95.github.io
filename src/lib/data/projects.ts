@@ -24,7 +24,7 @@ export const projects: CuratedProject[] = [
 		}
 	},
 	{
-		repo: 'ha-relay-panel',
+		repo: 'jw-ha-relay-panel',
 		tagline: 'Turns relays into simple thermostats in Home Assistant.',
 		period: '2026',
 		summary:
@@ -97,7 +97,7 @@ export const projects: CuratedProject[] = [
 		shot: { src: 'shots/tailboard-companion.webp', width: 900, height: 562 }
 	},
 	{
-		repo: 'uptime-kuma-compact-theme',
+		repo: 'jw-uptime-kuma-compact-theme',
 		title: 'uptime-kuma-theme',
 		tagline: 'A compact, full-width theme for Uptime Kuma status pages.',
 		period: '2026',
